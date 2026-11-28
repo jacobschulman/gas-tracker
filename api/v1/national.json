@@ -5411,12 +5411,26 @@
       "premium": 3.8866,
       "diesel": 3.769,
       "e85": 2.4343
+    },
+    "2026-11-28": {
+      "regular": 3.5305,
+      "midGrade": 4.0316,
+      "premium": 4.4289,
+      "diesel": 5.6664,
+      "e85": 2.6231
+    },
+    "2025-11-28": {
+      "regular": 3.0222,
+      "midGrade": 3.517,
+      "premium": 3.8755,
+      "diesel": 3.7673,
+      "e85": 2.4234
     }
   },
   "metadata": {
-    "lastUpdated": "2026-11-27T22:28:40.664Z",
-    "totalDays": 812,
+    "lastUpdated": "2026-11-28T21:31:35.042Z",
+    "totalDays": 814,
     "firstDate": "2020-03-16",
-    "lastDate": "2026-11-27"
+    "lastDate": "2026-11-28"
   }
 }
