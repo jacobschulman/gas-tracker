@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "national": {
     "regular": 3.3967,
     "midGrade": 3.9298,
@@ -316,9 +316,9 @@
     }
   },
   "metadata": {
-    "lastUpdated": "2026-12-15T11:09:44.402Z",
-    "totalDays": 836,
+    "lastUpdated": "2026-12-16T06:53:17.604Z",
+    "totalDays": 839,
     "firstDate": "2020-03-16",
-    "lastDate": "2026-12-15"
+    "lastDate": "2026-12-16"
   }
 }
