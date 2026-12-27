@@ -1674,12 +1674,18 @@
       "midGrade": 3.4011,
       "premium": 3.7433,
       "diesel": 4.4423
+    },
+    "2026-12-27": {
+      "regular": 2.8812,
+      "midGrade": 3.357,
+      "premium": 3.7094,
+      "diesel": 4.4017
     }
   },
   "metadata": {
-    "lastUpdated": "2026-12-26T18:37:55.273Z",
-    "totalDays": 859,
+    "lastUpdated": "2026-12-27T18:42:18.273Z",
+    "totalDays": 861,
     "firstDate": "2020-03-16",
-    "lastDate": "2026-12-26"
+    "lastDate": "2026-12-27"
   }
 }
