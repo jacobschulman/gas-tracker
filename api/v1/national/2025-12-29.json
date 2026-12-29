@@ -1,9 +1,10 @@
 {
   "date": "2025-12-29",
   "prices": {
-    "regular": 2.811,
-    "midGrade": 3.389,
-    "premium": 3.761,
-    "diesel": 3.5
+    "regular": 2.825,
+    "midGrade": 3.2979,
+    "premium": 3.6687,
+    "diesel": 3.5524,
+    "e85": 2.2111
   }
 }

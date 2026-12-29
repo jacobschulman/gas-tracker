@@ -952,10 +952,11 @@
       "e85": 2.2621
     },
     "2025-12-29": {
-      "regular": 2.811,
-      "midGrade": 3.389,
-      "premium": 3.761,
-      "diesel": 3.5
+      "regular": 2.825,
+      "midGrade": 3.2979,
+      "premium": 3.6687,
+      "diesel": 3.5524,
+      "e85": 2.2111
     },
     "2026-01-05": {
       "regular": 2.796,
@@ -5771,12 +5772,19 @@
       "premium": 3.6774,
       "diesel": 3.5649,
       "e85": 2.2238
+    },
+    "2026-12-29": {
+      "regular": 3.329,
+      "midGrade": 3.8617,
+      "premium": 4.2477,
+      "diesel": 4.9125,
+      "e85": 2.4691
     }
   },
   "metadata": {
-    "lastUpdated": "2026-12-28T23:38:59.555Z",
-    "totalDays": 863,
+    "lastUpdated": "2026-12-29T21:02:46.004Z",
+    "totalDays": 864,
     "firstDate": "2020-03-16",
-    "lastDate": "2026-12-28"
+    "lastDate": "2026-12-29"
   }
 }
