@@ -1,324 +1,324 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "national": {
-    "regular": 3.337,
-    "midGrade": 3.8817,
-    "premium": 4.2643,
-    "diesel": 4.9038,
-    "e85": 2.4867
+    "regular": 3.338,
+    "midGrade": 3.8781,
+    "premium": 4.2608,
+    "diesel": 4.877,
+    "e85": 2.4904
   },
   "states": {
     "AL": {
-      "regular": 3.0392,
-      "midGrade": 3.5558,
-      "premium": 3.9734,
-      "diesel": 4.6878
+      "regular": 3.0355,
+      "midGrade": 3.5384,
+      "premium": 3.9626,
+      "diesel": 4.6776
     },
     "AK": {
-      "regular": 3.8336,
-      "midGrade": 4.059,
-      "premium": 4.3303,
-      "diesel": 5.3039
+      "regular": 3.8328,
+      "midGrade": 4.0391,
+      "premium": 4.318,
+      "diesel": 5.2909
     },
     "AZ": {
-      "regular": 3.4355,
-      "midGrade": 3.7962,
-      "premium": 4.1328,
-      "diesel": 4.9423
+      "regular": 3.4195,
+      "midGrade": 3.7814,
+      "premium": 4.1229,
+      "diesel": 4.9232
     },
     "AR": {
-      "regular": 2.9124,
-      "midGrade": 3.4128,
-      "premium": 3.8006,
-      "diesel": 4.3838
+      "regular": 2.9288,
+      "midGrade": 3.4294,
+      "premium": 3.806,
+      "diesel": 4.3687
     },
     "CA": {
-      "regular": 5.1765,
-      "midGrade": 5.4119,
-      "premium": 5.6133,
-      "diesel": 6.6921
+      "regular": 5.1779,
+      "midGrade": 5.4116,
+      "premium": 5.6124,
+      "diesel": 6.6669
     },
     "CO": {
-      "regular": 3.084,
-      "midGrade": 3.4847,
-      "premium": 3.8194,
-      "diesel": 4.3684
+      "regular": 3.0732,
+      "midGrade": 3.4846,
+      "premium": 3.8212,
+      "diesel": 4.3516
     },
     "CT": {
-      "regular": 3.4471,
-      "midGrade": 4.1789,
-      "premium": 4.5864,
+      "regular": 3.4398,
+      "midGrade": 4.1732,
+      "premium": 4.5837,
       "diesel": 5.5485
     },
     "DE": {
-      "regular": 3.1268,
-      "midGrade": 3.7835,
-      "premium": 4.079,
-      "diesel": 5.2569
+      "regular": 3.1126,
+      "midGrade": 3.7902,
+      "premium": 4.0721,
+      "diesel": 5.1193
     },
     "DC": {
-      "regular": 3.8,
-      "midGrade": 4.435,
-      "premium": 4.7251,
-      "diesel": 6.0212
+      "regular": 3.7899,
+      "midGrade": 4.479,
+      "premium": 4.7481,
+      "diesel": 5.9752
     },
     "FL": {
-      "regular": 3.247,
-      "midGrade": 3.7292,
-      "premium": 4.0666,
-      "diesel": 4.9247
+      "regular": 3.2271,
+      "midGrade": 3.7037,
+      "premium": 4.044,
+      "diesel": 4.8986
     },
     "GA": {
-      "regular": 2.825,
-      "midGrade": 3.3105,
-      "premium": 3.7486,
-      "diesel": 4.4738
+      "regular": 2.836,
+      "midGrade": 3.3249,
+      "premium": 3.7609,
+      "diesel": 4.4558
     },
     "HI": {
-      "regular": 5.4752,
-      "midGrade": 5.8085,
-      "premium": 6.0305,
-      "diesel": 7.1315
+      "regular": 5.4938,
+      "midGrade": 5.7862,
+      "premium": 6.054,
+      "diesel": 7.1443
     },
     "ID": {
-      "regular": 3.1148,
-      "midGrade": 3.4132,
-      "premium": 3.6904,
-      "diesel": 4.6979
+      "regular": 3.1046,
+      "midGrade": 3.4076,
+      "premium": 3.6847,
+      "diesel": 4.6744
     },
     "IL": {
-      "regular": 3.595,
-      "midGrade": 4.2059,
-      "premium": 4.7713,
-      "diesel": 4.8648
+      "regular": 3.6153,
+      "midGrade": 4.2225,
+      "premium": 4.7805,
+      "diesel": 4.8364
     },
     "IN": {
-      "regular": 3.4222,
-      "midGrade": 4.0171,
-      "premium": 4.5479,
-      "diesel": 4.969
+      "regular": 3.4926,
+      "midGrade": 4.0712,
+      "premium": 4.5937,
+      "diesel": 4.9364
     },
     "IA": {
-      "regular": 2.786,
-      "midGrade": 3.131,
-      "premium": 3.6832,
-      "diesel": 4.2669
+      "regular": 2.8112,
+      "midGrade": 3.1578,
+      "premium": 3.7096,
+      "diesel": 4.2398
     },
     "KS": {
-      "regular": 2.9161,
-      "midGrade": 3.277,
-      "premium": 3.6636,
-      "diesel": 4.2189
+      "regular": 2.9054,
+      "midGrade": 3.2698,
+      "premium": 3.6452,
+      "diesel": 4.1944
     },
     "KY": {
-      "regular": 3.0083,
-      "midGrade": 3.5957,
-      "premium": 4.0474,
-      "diesel": 4.6165
+      "regular": 3.041,
+      "midGrade": 3.6237,
+      "premium": 4.0725,
+      "diesel": 4.5991
     },
     "LA": {
-      "regular": 3.0009,
-      "midGrade": 3.5327,
-      "premium": 3.9376,
-      "diesel": 4.5782
+      "regular": 3.0087,
+      "midGrade": 3.529,
+      "premium": 3.9433,
+      "diesel": 4.5627
     },
     "ME": {
-      "regular": 3.3492,
-      "midGrade": 3.8913,
-      "premium": 4.398,
-      "diesel": 5.3868
+      "regular": 3.3468,
+      "midGrade": 3.8853,
+      "premium": 4.3793,
+      "diesel": 5.3822
     },
     "MD": {
-      "regular": 3.2492,
-      "midGrade": 3.8895,
-      "premium": 4.1795,
-      "diesel": 5.2636
+      "regular": 3.2426,
+      "midGrade": 3.8714,
+      "premium": 4.1713,
+      "diesel": 5.178
     },
     "MA": {
-      "regular": 3.3559,
-      "midGrade": 4.0234,
-      "premium": 4.4537,
-      "diesel": 5.3685
+      "regular": 3.3464,
+      "midGrade": 4.0269,
+      "premium": 4.4445,
+      "diesel": 5.3584
     },
     "MI": {
-      "regular": 3.3992,
-      "midGrade": 4.0569,
-      "premium": 4.6556,
-      "diesel": 4.8699
+      "regular": 3.3706,
+      "midGrade": 4.0266,
+      "premium": 4.6236,
+      "diesel": 4.8457
     },
     "MN": {
-      "regular": 3.0383,
-      "midGrade": 3.531,
-      "premium": 4.0505,
-      "diesel": 4.5418
+      "regular": 3.0353,
+      "midGrade": 3.523,
+      "premium": 4.0554,
+      "diesel": 4.5168
     },
     "MS": {
-      "regular": 3.0457,
-      "midGrade": 3.5398,
-      "premium": 3.9164,
-      "diesel": 4.5412
+      "regular": 3.0451,
+      "midGrade": 3.5287,
+      "premium": 3.921,
+      "diesel": 4.5198
     },
     "MO": {
-      "regular": 2.9421,
-      "midGrade": 3.3236,
-      "premium": 3.6876,
-      "diesel": 4.2799
+      "regular": 2.9626,
+      "midGrade": 3.3555,
+      "premium": 3.7051,
+      "diesel": 4.246
     },
     "MT": {
-      "regular": 3.2772,
-      "midGrade": 3.5981,
-      "premium": 3.9583,
-      "diesel": 4.4256
+      "regular": 3.2602,
+      "midGrade": 3.563,
+      "premium": 3.9297,
+      "diesel": 4.3669
     },
     "NE": {
-      "regular": 3.0779,
-      "midGrade": 3.3476,
-      "premium": 3.8394,
-      "diesel": 4.3213
+      "regular": 3.0744,
+      "midGrade": 3.3191,
+      "premium": 3.8581,
+      "diesel": 4.2761
     },
     "NV": {
-      "regular": 4.1954,
-      "midGrade": 4.5021,
-      "premium": 4.8213,
-      "diesel": 5.6165
+      "regular": 4.1907,
+      "midGrade": 4.4964,
+      "premium": 4.8047,
+      "diesel": 5.5919
     },
     "NH": {
-      "regular": 3.3046,
-      "midGrade": 3.8977,
-      "premium": 4.3534,
-      "diesel": 5.2725
+      "regular": 3.2983,
+      "midGrade": 3.8967,
+      "premium": 4.3483,
+      "diesel": 5.2402
     },
     "NJ": {
-      "regular": 3.3712,
-      "midGrade": 3.9939,
-      "premium": 4.3271,
-      "diesel": 5.1203
+      "regular": 3.3627,
+      "midGrade": 3.9828,
+      "premium": 4.3102,
+      "diesel": 5.098
     },
     "NM": {
-      "regular": 3.1717,
-      "midGrade": 3.6263,
-      "premium": 3.9597,
-      "diesel": 4.4925
+      "regular": 3.1432,
+      "midGrade": 3.5859,
+      "premium": 3.9102,
+      "diesel": 4.4608
     },
     "NY": {
-      "regular": 3.5558,
-      "midGrade": 4.1367,
-      "premium": 4.5409,
-      "diesel": 5.6849
+      "regular": 3.5431,
+      "midGrade": 4.1263,
+      "premium": 4.5204,
+      "diesel": 5.6686
     },
     "NC": {
-      "regular": 3.1217,
-      "midGrade": 3.604,
-      "premium": 4.0056,
-      "diesel": 4.7313
+      "regular": 3.1247,
+      "midGrade": 3.6103,
+      "premium": 4.012,
+      "diesel": 4.6999
     },
     "ND": {
-      "regular": 3.0398,
-      "midGrade": 3.432,
-      "premium": 3.7929,
-      "diesel": 4.5456
+      "regular": 3.0274,
+      "midGrade": 3.4007,
+      "premium": 3.7789,
+      "diesel": 4.5315
     },
     "OH": {
-      "regular": 2.8721,
-      "midGrade": 3.4377,
-      "premium": 3.9747,
-      "diesel": 4.6038
+      "regular": 2.9055,
+      "midGrade": 3.4615,
+      "premium": 3.9974,
+      "diesel": 4.5838
     },
     "OK": {
-      "regular": 2.8345,
-      "midGrade": 3.2731,
-      "premium": 3.5771,
-      "diesel": 4.0257
+      "regular": 2.8225,
+      "midGrade": 3.2602,
+      "premium": 3.5609,
+      "diesel": 3.9981
     },
     "OR": {
-      "regular": 3.6952,
-      "midGrade": 3.9609,
-      "premium": 4.2554,
-      "diesel": 5.3995
+      "regular": 3.6892,
+      "midGrade": 3.9566,
+      "premium": 4.2548,
+      "diesel": 5.3675
     },
     "PA": {
-      "regular": 3.5981,
-      "midGrade": 4.0987,
-      "premium": 4.4854,
-      "diesel": 5.6829
+      "regular": 3.5892,
+      "midGrade": 4.0864,
+      "premium": 4.4722,
+      "diesel": 5.6614
     },
     "RI": {
-      "regular": 3.3048,
-      "midGrade": 4.0405,
-      "premium": 4.4294,
-      "diesel": 5.2194
+      "regular": 3.302,
+      "midGrade": 4.0511,
+      "premium": 4.4234,
+      "diesel": 5.1979
     },
     "SC": {
-      "regular": 3.0308,
-      "midGrade": 3.5236,
-      "premium": 3.9199,
-      "diesel": 4.4474
+      "regular": 3.0243,
+      "midGrade": 3.5179,
+      "premium": 3.9055,
+      "diesel": 4.4239
     },
     "SD": {
-      "regular": 3.0439,
-      "midGrade": 3.3059,
-      "premium": 3.78,
-      "diesel": 4.2982
+      "regular": 3.0424,
+      "midGrade": 3.3102,
+      "premium": 3.8047,
+      "diesel": 4.2685
     },
     "TN": {
-      "regular": 2.9994,
-      "midGrade": 3.5411,
-      "premium": 3.9519,
-      "diesel": 4.6264
+      "regular": 3.0238,
+      "midGrade": 3.5574,
+      "premium": 3.9687,
+      "diesel": 4.5989
     },
     "TX": {
-      "regular": 2.9449,
-      "midGrade": 3.482,
-      "premium": 3.8607,
-      "diesel": 4.3173
+      "regular": 2.9442,
+      "midGrade": 3.4798,
+      "premium": 3.8594,
+      "diesel": 4.2927
     },
     "UT": {
-      "regular": 3.0563,
-      "midGrade": 3.3392,
-      "premium": 3.5914,
-      "diesel": 4.6644
+      "regular": 3.0895,
+      "midGrade": 3.3766,
+      "premium": 3.6174,
+      "diesel": 4.6429
     },
     "VT": {
-      "regular": 3.5246,
-      "midGrade": 4.1436,
-      "premium": 4.5849,
-      "diesel": 5.284
+      "regular": 3.5243,
+      "midGrade": 4.1338,
+      "premium": 4.5763,
+      "diesel": 5.2498
     },
     "VA": {
-      "regular": 3.253,
-      "midGrade": 3.7805,
-      "premium": 4.1669,
-      "diesel": 5.3221
+      "regular": 3.2411,
+      "midGrade": 3.7694,
+      "premium": 4.1643,
+      "diesel": 5.2966
     },
     "WA": {
-      "regular": 4.0755,
-      "midGrade": 4.3694,
-      "premium": 4.628,
-      "diesel": 5.8386
+      "regular": 4.0703,
+      "midGrade": 4.3705,
+      "premium": 4.6371,
+      "diesel": 5.8083
     },
     "WV": {
-      "regular": 3.1728,
-      "midGrade": 3.6038,
-      "premium": 4.0308,
-      "diesel": 5.2827
+      "regular": 3.1671,
+      "midGrade": 3.5889,
+      "premium": 4.0237,
+      "diesel": 5.2766
     },
     "WI": {
-      "regular": 2.948,
-      "midGrade": 3.5711,
-      "premium": 4.1088,
-      "diesel": 4.5609
+      "regular": 2.9467,
+      "midGrade": 3.5701,
+      "premium": 4.1118,
+      "diesel": 4.5304
     },
     "WY": {
-      "regular": 3.2083,
-      "midGrade": 3.5341,
-      "premium": 3.827,
-      "diesel": 4.7406
+      "regular": 3.1874,
+      "midGrade": 3.5053,
+      "premium": 3.7998,
+      "diesel": 4.6984
     }
   },
   "metadata": {
-    "lastUpdated": "2026-12-30T20:32:18.257Z",
-    "totalDays": 866,
+    "lastUpdated": "2026-12-31T20:46:36.801Z",
+    "totalDays": 868,
     "firstDate": "2020-03-16",
-    "lastDate": "2026-12-30"
+    "lastDate": "2026-12-31"
   }
 }
